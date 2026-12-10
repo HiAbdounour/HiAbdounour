@@ -21,7 +21,7 @@
   
   [<img width="400" height="160" alt="Image" src="https://github.com/user-attachments/assets/6b41a1f3-c887-4fc6-92cb-cf35e03cdc06" />](https://github.com/MonPetitTrafic/MonPetitTrafic)
   [<img width="400" height="160" alt="Image" src="https://github.com/user-attachments/assets/ac8898bd-c989-499d-9bcd-461f9e979968" />](https://github.com/MonPetitTrafic/api)
-  [<img width="400" height="160" alt="shit2" src="https://github.com/user-attachments/assets/dc6ee73f-85c8-4f09-a10c-95ecd2af275d" />](https://github.com/HiAbdounour/GateToTheCool)
+  [<img width="400" height="160" alt="cool" src="https://github.com/user-attachments/assets/0e4ebd09-e929-45b8-9b45-f336855ac341" />](https://github.com/HiAbdounour/GateToTheCool)
 </details>
 
 <details>
